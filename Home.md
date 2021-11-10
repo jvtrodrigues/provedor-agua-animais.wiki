@@ -7,4 +7,14 @@ Pensando nisso e tendo a oportunidade de desenvolver, através da disciplina de 
 
 ![Gato ouvindo música](https://c.tenor.com/jFn8sS1Et-0AAAAd/cat.gif)
 
+## Materiais Necessários
+- 1 Arduino Uno R3 + Cabo USB;
+- 1 Sensor de Chuva / Nível de Água;
+- 1 Mini Bomba de Água (d’água) para Arduino RS-385;
+- Jumpers;
+- 1 Galão de água;
+
+## Inspirações
+- [PROJETO ARDUINO DE IRRIGAÇÃO AUTOMÁTICA – SUA PLANTA SEMPRE BEM CUIDADA](https://www.usinainfo.com.br/blog/projeto-arduino-de-irrigacao-automatica-sua-planta-sempre-bem-cuidada/);
+
 Esse projeto está sendo desenvolvido para a cadeira de Tópicos Avançados, do Curso de Sistemas Para Internet, do IFRS.
